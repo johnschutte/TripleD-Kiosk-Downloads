@@ -5,10 +5,10 @@ The source code is kept in a private repository; this repository only holds the 
 
 | Download | What it is | Install |
 | --- | --- | --- |
-| [**TripleD-Kiosk-portable.zip**](https://github.com/johnschutte/TripleD-Kiosk-Downloads/releases/latest/download/TripleD-Kiosk-portable.zip) | The TripleD observer board for Chrome or Chromium on a computer that runs the Autodarts board software (macOS, Windows, Linux): Autodarts' observer page for the board, number-pad controls, REMOVE DARTS banner, TripleD background and screensaver, OcheCam camera share from the browser. | Unzip to a permanent folder; Chrome › `chrome://extensions` › Developer mode › **Load unpacked** |
-| [**TripleD-Kiosk-for-iPad.zip**](https://github.com/johnschutte/TripleD-Kiosk-Downloads/releases/latest/download/TripleD-Kiosk-for-iPad.zip) | play.autodarts.com on the bar iPad with the account and settings areas locked; an admin code opens the whole site. | Orion browser › Extensions › **+** › **Install from file** |
+| [**TripleD-Kiosk-portable.zip**](https://github.com/johnschutte/TripleD-Kiosk-Downloads/raw/main/downloads/TripleD-Kiosk-portable.zip) | The TripleD observer board for Chrome or Chromium on a computer that runs the Autodarts board software (macOS, Windows, Linux): Autodarts' observer page for the board, number-pad controls, REMOVE DARTS banner, TripleD background and screensaver, OcheCam camera share from the browser. | Unzip to a permanent folder; Chrome › `chrome://extensions` › Developer mode › **Load unpacked** |
+| [**TripleD-Kiosk-for-iPad.zip**](https://github.com/johnschutte/TripleD-Kiosk-Downloads/raw/main/downloads/TripleD-Kiosk-for-iPad.zip) | play.autodarts.com on the bar iPad with the account and settings areas locked; an admin code opens the whole site. | Orion browser › Extensions › **+** › **Install from file** |
 
-All releases: [Releases](https://github.com/johnschutte/TripleD-Kiosk-Downloads/releases).
+Current versions: TripleD Kiosk (portable) **2.2.0**, TripleD Kiosk for iPad **1.1.1** (2026-12-14). Earlier and current versions by number: [`downloads/versions/`](downloads/versions); checksums: [`downloads/SHA256SUMS`](downloads/SHA256SUMS).
 
 ## TripleD Kiosk (portable): first steps
 
