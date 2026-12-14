@@ -1,0 +1,29 @@
+# TripleD Kiosk downloads
+
+Ready-to-install builds of the TripleD Kiosk browser extensions for [Autodarts](https://play.autodarts.com) boards.
+The source code is kept in a private repository; this repository only holds the downloads.
+
+| Download | What it is | Install |
+| --- | --- | --- |
+| [**TripleD-Kiosk-portable.zip**](https://github.com/johnschutte/TripleD-Kiosk-Downloads/releases/latest/download/TripleD-Kiosk-portable.zip) | The TripleD observer board for Chrome or Chromium on a computer that runs the Autodarts board software (macOS, Windows, Linux): Autodarts' observer page for the board, number-pad controls, REMOVE DARTS banner, TripleD background and screensaver, OcheCam camera share from the browser. | Unzip to a permanent folder; Chrome › `chrome://extensions` › Developer mode › **Load unpacked** |
+| [**TripleD-Kiosk-for-iPad.zip**](https://github.com/johnschutte/TripleD-Kiosk-Downloads/releases/latest/download/TripleD-Kiosk-for-iPad.zip) | play.autodarts.com on the bar iPad with the account and settings areas locked; an admin code opens the whole site. | Orion browser › Extensions › **+** › **Install from file** |
+
+All releases: [Releases](https://github.com/johnschutte/TripleD-Kiosk-Downloads/releases).
+
+## TripleD Kiosk (portable): first steps
+
+1. The Autodarts board software must run on the computer (its board manager at http://127.0.0.1:3180).
+2. Load the unzipped folder in Chrome (above), open play.autodarts.com and sign in with the board's account.
+3. Admin mode: 9 on the number pad, then the admin code. **The default code is `769231`; change it at once** in
+   TripleD settings › Change the admin code.
+4. OcheCam: TripleD settings › OCHECAM › **OcheCam camera**, press until the camera to share shows; allow camera
+   access in Chrome (and on macOS in System Settings › Privacy & Security › Camera).
+5. Full screen on macOS: `open -a "Google Chrome" --args --kiosk https://play.autodarts.com`.
+
+Not in the portable build (they need TripleD Darts OS): updates, the screen turning off at night, your own screensaver
+pictures and videos, and the operating-system lock on Chrome's settings pages.
+
+## TripleD Kiosk for iPad: first steps
+
+1. Install from file in Orion, open play.autodarts.com and sign in with the board's account.
+2. Tap the small lock (bottom left), enter the admin code (default `769231`), then **Set admin code** at once.
