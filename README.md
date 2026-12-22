@@ -9,7 +9,7 @@ The source code is kept in a private repository; this repository only holds the 
 | [**OcheCam-for-AutoDarts.zip**](https://github.com/johnschutte/TripleD-Kiosk-Downloads/raw/main/downloads/OcheCam-for-AutoDarts.zip) | OcheCam on its own, for a personal board that doesn't run the TripleD kiosk: see the opponent's oche camera in online Autodarts matches and share yours from a webcam. Pairs by itself with other OcheCam players and TripleD boards. | Unzip to a permanent folder; Chrome › `chrome://extensions` › Developer mode › **Load unpacked** |
 | [**TripleD-Kiosk-for-iPad.zip**](https://github.com/johnschutte/TripleD-Kiosk-Downloads/raw/main/downloads/TripleD-Kiosk-for-iPad.zip) | play.autodarts.com on the bar iPad with the account and settings areas locked; an admin code opens the whole site. | Orion browser › Extensions › **+** › **Install from file** |
 
-Current versions: TripleD Kiosk (portable) **2.3.0** (2026-12-21), TripleD Kiosk for iPad **1.1.1** (2026-12-14), OcheCam for AutoDarts **1.3.0** (2026-12-22, testing). Earlier and current versions by number: [`downloads/versions/`](downloads/versions); checksums: [`downloads/SHA256SUMS`](downloads/SHA256SUMS).
+Current versions: TripleD Kiosk (portable) **2.4.0** (2026-12-22), TripleD Kiosk for iPad **1.1.1** (2026-12-14), OcheCam for AutoDarts **1.3.0** (2026-12-22, testing). Earlier and current versions by number: [`downloads/versions/`](downloads/versions); checksums: [`downloads/SHA256SUMS`](downloads/SHA256SUMS).
 
 ## TripleD Kiosk (portable): first steps
 
@@ -18,8 +18,9 @@ Current versions: TripleD Kiosk (portable) **2.3.0** (2026-12-21), TripleD Kiosk
 3. Admin mode: 9 on the number pad, then the admin code. **The default code is `769231`; change it at once** in
    TripleD settings › Change the admin code.
 4. OcheCam: TripleD settings › OCHECAM › **OcheCam camera**, press until the camera to share shows; allow camera
-   access in Chrome (and on macOS in System Settings › Privacy & Security › Camera). The same section flips the
-   picture (normal, mirrored, upside down) and shows or hides the share QR code.
+   access in Chrome (and on macOS in System Settings › Privacy & Security › Camera). The same section sets what
+   OcheCam shows (current player or only opponents), flips the picture (normal, mirrored, upside down) and shows or
+   hides the share QR code.
 5. Full screen on macOS: `open -a "Google Chrome" --args --kiosk https://play.autodarts.com`.
 
 Not in the portable build (they need TripleD Darts OS): updates, the screen turning off at night, your own screensaver
