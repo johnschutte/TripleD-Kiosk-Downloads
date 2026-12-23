@@ -9,7 +9,7 @@ The source code is kept in a private repository; this repository only holds the 
 | [**OcheCam-for-AutoDarts.zip**](https://github.com/johnschutte/TripleD-Kiosk-Downloads/raw/main/downloads/OcheCam-for-AutoDarts.zip) | OcheCam on its own, for a personal board that doesn't run the TripleD kiosk: see the opponent's oche camera in online Autodarts matches and share yours from a webcam. Pairs by itself with other OcheCam players and TripleD boards. | Unzip to a permanent folder; Chrome › `chrome://extensions` › Developer mode › **Load unpacked** |
 | [**TripleD-Kiosk-for-iPad.zip**](https://github.com/johnschutte/TripleD-Kiosk-Downloads/raw/main/downloads/TripleD-Kiosk-for-iPad.zip) | play.autodarts.com on the bar iPad with the account and settings areas locked; an admin code opens the whole site. | Orion browser › Extensions › **+** › **Install from file** |
 
-Current versions: TripleD Kiosk (portable) **2.4.0** (2026-12-22), TripleD Kiosk for iPad **1.1.1** (2026-12-14), OcheCam for AutoDarts **1.3.0** (2026-12-22, testing). Earlier and current versions by number: [`downloads/versions/`](downloads/versions); checksums: [`downloads/SHA256SUMS`](downloads/SHA256SUMS).
+Current versions: TripleD Kiosk (portable) **2.5.0** (2026-12-23), TripleD Kiosk for iPad **1.1.1** (2026-12-14), OcheCam for AutoDarts **1.3.0** (2026-12-22, testing). Earlier and current versions by number: [`downloads/versions/`](downloads/versions); checksums: [`downloads/SHA256SUMS`](downloads/SHA256SUMS).
 
 ## TripleD Kiosk (portable): first steps
 
